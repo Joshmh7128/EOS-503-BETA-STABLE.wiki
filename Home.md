@@ -9,7 +9,8 @@ This Wiki has been boiled down to a series of frequently asked questions about E
 Stable versions are able to correctly connect to UConn's servers, and have no known crashes. Unstable versions connect to a local server allowing developers to test functionality on their own computers, and may contain crashes. If you are not a developer or member of our testing team we strongly recommend that you play the Stable version of the game. However, as we continue to add more content and features to the game, they will be available first on the testing branch. Additionally, it should be made known that the Stable branch contains no _**known**_ crashes, and may contain issues we have not discovered yet. If your game does crash, please copy the error code and submit it via [this Google Form](https://forms.gle/JqyLQzwsxpQhVAEA8) so that we may remedy the problem.
 
 ## How can I play the game?
-For the latest stable version, you can find the game hosted [here](https://github.com/Joshmh7128/EOS-503-BETA-STABLE).
+We recommend the Stable version of the game for the majority of users. For the latest Stable version, you can find the game hosted [here](https://github.com/Joshmh7128/EOS-503-BETA-STABLE).
+
 For the latest unstable version, you can find the game hosted [here](https://joshmh7128.github.io/EOS-503-BETA-TESTING/). 
 
 We strongly recommend playing the game in your computer's proprietary browser, as they are able to allocate more memory and play the game more easily. For Windows this would be Microsoft Edge, for OSX this would be Safari. If you do not have access to / prefer these browsers, the game has been extensively tested in Google Chrome to ensure access for ChromeOS devices. If you cannot access any of the aforementioned browsers, Mozilla Firefox also works very well, but has not been fully tested by our team. By default Opera does not allow WebGL, you will need to enable it in the settings of your browser.
