@@ -3,16 +3,19 @@
 ***
 
 ## What can I find on this Wiki?
-This Wiki has been boiled down to a series of frequently asked questions about EOS-503. You should be able to find most answers to your questions here, pertaining to playing the game. This repository contains all Stable versions of EOS-503. It has a sister repository which contains all the Unstable versions of the game, which can be found [here](https://github.com/Joshmh7128/EOS-503-BETA-TESTING). To learn more about how repositories and GitHub work as a whole, GitHub has created several guides to help new users, the first of which can be found [here](https://guides.github.com/activities/hello-world/). This Wiki was last updated by Josh Hirshfield on 08/06/21.
+This Wiki has been boiled down to a series of frequently asked questions about EOS-503. You should be able to find most answers to your questions here, pertaining to playing the game. This repository contains all Stable versions of EOS-503. It has a sister repository which contains all the Unstable versions of the game, which can be found [here](https://github.com/Joshmh7128/EOS-503-BETA-TESTING). To learn more about how repositories and GitHub work as a whole, GitHub has created several guides to help new users, the first of which can be found [here](https://guides.github.com/activities/hello-world/). 
+
+_This Wiki was last updated by Josh Hirshfield on 08/06/21._
 
 ## What are the differences between Stable and Unstable versions of the game?
 Stable versions are able to correctly connect to UConn's servers, and have no known crashes. Unstable versions connect to a local server allowing developers to test functionality on their own computers, and may contain crashes. If you are not a developer or member of our testing team we strongly recommend that you play the Stable version of the game. However, as we continue to add more content and features to the game, they will be available first on the testing branch. Additionally, it should be made known that the Stable branch contains no _**known**_ crashes, and may contain issues we have not discovered yet. If your game does crash, please copy the error code and submit it via [this Google Form](https://forms.gle/JqyLQzwsxpQhVAEA8) so that we may remedy the problem.
 
 ## How can I play the game?
-We recommend the Stable version of the game for the majority of users. 
-For the latest Stable version, you can find the game hosted [here](https://github.com/Joshmh7128/EOS-503-BETA-STABLE).
+**We recommend the Stable version of the game for the majority of users.**
 
-For the latest unstable version, you can find the game hosted [here](https://joshmh7128.github.io/EOS-503-BETA-TESTING/). 
+For the latest **Stable** version, you can find the game hosted [here](https://github.com/Joshmh7128/EOS-503-BETA-STABLE).
+
+For the latest **Unstable** version, you can find the game hosted [here](https://joshmh7128.github.io/EOS-503-BETA-TESTING/). 
 
 We strongly recommend playing the game in your computer's proprietary browser, as they are able to allocate more memory and play the game more easily. For Windows this would be Microsoft Edge, for OSX this would be Safari. If you do not have access to / prefer these browsers, the game has been extensively tested in Google Chrome to ensure access for ChromeOS devices. If you cannot access any of the aforementioned browsers, Mozilla Firefox also works very well, but has not been fully tested by our team. By default Opera does not allow WebGL, you will need to enable it in the settings of your browser.
 
@@ -24,3 +27,6 @@ We recommend against this as we only maintain an up to date WebGL version of the
 ## How do I read the branch version numbers?
 When a version of EOS-503 is pushed to any live repositories the branch is given a version number. As of writing this, the latest version is `08.03.21_beta_01.152.32b_r1.0.6`. The layout of version numbers is to deliver as much information as possible in one line, the format is: 
 `month.date.year_type_versionNumber_releaseNumber`. So in the case of our latest version, we know it was built on August 3rd, 2021, it is a WebGL Beta build (WebGL Beta builds are marked as `beta` and Windows Beta builds are marked as `winbeta`), it was made from development version 01.152.32b, and is release version r1.0.6. The development version number does not matter as much, but when trying to find a Windows build or a specific build, the date and release number of the versions is where you should begin. Release numbers consist of `major.minor.publicRelease`, where `major` marks a major milestone for the project, `minor` marks a minor modification to the build, and `publicRelease` marks how many versions of the project have been released. The fastest and easiest way to locate the latest release is to find the one with the latest date and/or the highest `publicRelease` value.
+
+## Can I send in Questions or Comments about the game?
+Yes, if you would like to submit a question or comment you can do so through [this Google Form](https://docs.google.com/forms/d/e/1FAIpQLScsSvYZjpqKy-JvKlXf7K5GV7jvkhP76qtDp70RPaxiR1McPA/viewform?usp=sf_link). We appreciate any feedback you have about your gameplay experience.
