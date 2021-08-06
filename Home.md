@@ -3,7 +3,7 @@
 ***
 
 ## What can I find on this Wiki?
-This Wiki has been boiled down to a series of frequently asked questions about EOS-503. You should be able to find most answers to your questions here, pertaining to playing the game. This repository contains all Stable versions of EOS-503. It has a sister repository which contains all the Unstable versions of the game, which can be found [here](https://github.com/Joshmh7128/EOS-503-BETA-TESTING). To learn more about how repositories and GitHub work as a whole, GitHub has created several guides to help new users, the first of which can be found `[here](https://guides.github.com/activities/hello-world/)`.
+This Wiki has been boiled down to a series of frequently asked questions about EOS-503. You should be able to find most answers to your questions here, pertaining to playing the game. This repository contains all Stable versions of EOS-503. It has a sister repository which contains all the Unstable versions of the game, which can be found [here](https://github.com/Joshmh7128/EOS-503-BETA-TESTING). To learn more about how repositories and GitHub work as a whole, GitHub has created several guides to help new users, the first of which can be found [here](https://guides.github.com/activities/hello-world/).
 
 ## What are the differences between Stable and Unstable versions of the game?
 Stable versions are able to correctly connect to UConn's servers, and have no known crashes. Unstable versions connect to a local server allowing developers to test functionality on their own computers, and may contain crashes.
