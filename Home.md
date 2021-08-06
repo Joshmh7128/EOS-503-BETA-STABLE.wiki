@@ -3,10 +3,10 @@
 ***
 
 ## What can I find on this Wiki?
-This Wiki has been boiled down to a series of frequently asked questions about EOS-503. You should be able to find most answers to your questions here, pertaining to playing the game. This repository contains all Stable versions of EOS-503. It has a sister repository which contains all the Unstable versions of the game, which can be found [here](https://github.com/Joshmh7128/EOS-503-BETA-TESTING). To learn more about how repositories and GitHub work as a whole, GitHub has created several guides to help new users, the first of which can be found [here](https://guides.github.com/activities/hello-world/).
+This Wiki has been boiled down to a series of frequently asked questions about EOS-503. You should be able to find most answers to your questions here, pertaining to playing the game. This repository contains all Stable versions of EOS-503. It has a sister repository which contains all the Unstable versions of the game, which can be found [here](https://github.com/Joshmh7128/EOS-503-BETA-TESTING). To learn more about how repositories and GitHub work as a whole, GitHub has created several guides to help new users, the first of which can be found [here](https://guides.github.com/activities/hello-world/). This Wiki was last updated by Josh Hirshfield on 08/06/21.
 
 ## What are the differences between Stable and Unstable versions of the game?
-Stable versions are able to correctly connect to UConn's servers, and have no known crashes. Unstable versions connect to a local server allowing developers to test functionality on their own computers, and may contain crashes.
+Stable versions are able to correctly connect to UConn's servers, and have no known crashes. Unstable versions connect to a local server allowing developers to test functionality on their own computers, and may contain crashes. If you are not a developer or member of our testing team we strongly recommend that you play the Stable version of the game. However, as we continue to add more content and features to the game, they will be available first on the testing branch. Additionally, it should be made known that the Stable branch contains no _**known**_ crashes, and may contain issues we have not discovered yet. If your game does crash, please copy the error code and submit it via [this Google Form](https://forms.gle/JqyLQzwsxpQhVAEA8) so that we may remedy the problem.
 
 ## How can I play the game?
 For the latest stable version, you can find the game hosted [here](https://github.com/Joshmh7128/EOS-503-BETA-STABLE).
