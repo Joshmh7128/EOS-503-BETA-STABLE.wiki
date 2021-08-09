@@ -10,7 +10,7 @@ _This Wiki was last updated by Josh Hirshfield on 08/06/21._
 ## How can I play the game?
 **We recommend the Stable version of the game for the majority of users.**
 
-For the latest **Stable** version, you can find the game hosted [here](https://github.com/Joshmh7128/EOS-503-BETA-STABLE).
+For the latest **Stable** version, you can find the game hosted [here](https://joshmh7128.github.io/EOS-503-BETA-STABLE/).
 
 For the latest **Unstable** version, you can find the game hosted [here](https://joshmh7128.github.io/EOS-503-BETA-TESTING/). 
 
