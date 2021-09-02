@@ -5,14 +5,16 @@
 ## What can I find on this Wiki?
 This Wiki has been boiled down to a series of frequently asked questions about EOS-503. This Wiki does not contain information on the gameplay elements, mechanics, or storyworld of EOS-503. You should be able to find most answers to your questions here pertaining to playing and running the game. This repository contains all Stable versions of EOS-503. It has a sister repository which contains all the Unstable versions of the game, which can be found [here](https://github.com/Joshmh7128/EOS-503-BETA-TESTING). To learn more about how repositories and GitHub work as a whole, GitHub has created several guides to help new users, the first of which can be found [here](https://guides.github.com/activities/hello-world/). 
 
-_This Wiki was last updated by Josh Hirshfield on 08/06/21._
+_This Wiki was last updated by Josh Hirshfield on 09/02/21._
 
 ## How can I play the game?
-**We recommend the Stable version of the game for the majority of users.**
+**We recommend the Stable version of the game for the majority of users. If you would like a more concise experience, there is a Demo available as well.**
 
 For the latest **Stable** version, you can find the game hosted [here](https://joshmh7128.github.io/EOS-503-BETA-STABLE/).
 
 For the latest **Unstable** version, you can find the game hosted [here](https://joshmh7128.github.io/EOS-503-BETA-TESTING/). 
+
+For the latest **Demo** version, you can find the game hosted [here](https://joshmh7128.github.io/EOS-503-DEMO/). 
 
 We strongly recommend playing the game in your computer's proprietary browser, as they are able to allocate more memory and play the game more easily. For Windows this would be Microsoft Edge, for OSX this would be Safari. If you do not have access to / prefer these browsers, the game has been extensively tested in Google Chrome to ensure access for ChromeOS devices. If you cannot access any of the aforementioned browsers, Mozilla Firefox also works very well, but has not been fully tested by our team. By default Opera does not allow WebGL, you will need to enable it in the settings of your browser.
 
