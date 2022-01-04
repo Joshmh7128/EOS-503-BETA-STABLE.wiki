@@ -10,11 +10,11 @@ _This Wiki was last updated by Josh Hirshfield on 09/02/21._
 ## How can I play the game?
 **We recommend the Stable version of the game for the majority of users. If you would like a more concise experience, there is a Demo available as well.**
 
-For the latest **Stable** version, you can find the game hosted [here](https://joshmh7128.github.io/EOS-503-BETA-STABLE/).
+For the latest **Stable** web version, you can find the game hosted [here](https://joshmh7128.github.io/EOS-503-BETA-STABLE/).
 
-For the latest **Unstable** version, you can find the game hosted [here](https://joshmh7128.github.io/EOS-503-BETA-TESTING/). 
+For the latest **Testing** web version, you can find the game hosted [here](https://joshmh7128.github.io/EOS-503-BETA-TESTING/). 
 
-For the latest **Demo** version, you can find the game hosted [here](https://joshmh7128.github.io/EOS-503-DEMO/). 
+For the latest **Demo** web version, you can find the game hosted [here](https://joshmh7128.github.io/EOS-503-DEMO/). 
 
 We strongly recommend playing the game in your computer's proprietary browser, as they are able to allocate more memory and play the game more easily. For Windows this would be Microsoft Edge, for OSX this would be Safari. If you do not have access to / prefer these browsers, the game has been extensively tested in Google Chrome to ensure access for ChromeOS devices. If you cannot access any of the aforementioned browsers, Mozilla Firefox also works very well, but has not been fully tested by our team. By default Opera does not allow WebGL, you will need to enable it in the settings of your browser.
 
